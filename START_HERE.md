@@ -71,6 +71,15 @@ parrot's analogy at Mathnawi 1:261 is the mistake the story is about). So for ev
   (types `passage` and `reading`; view: `sijill/views/readings.md`).
 - **The text decides:** keep a reading where couplets support it and name them; say where a reading goes beyond the text.
 
+## 4d. Rumi is quoted as the Muslim scholar he was (v57)
+Popular English versions of Rumi drop his Islamic references (the "Kaaba of grace" of Mathnawi 2:1950 becomes "one who
+helps"). So that the library never does the same:
+- **Quote him only from the Persian,** with the couplet or poem number (Mathnawi 2:1950; Divan, quatrain 1330). Never
+  quote an English adaptation or an unsourced "Rumi quote" as Rumi.
+- **Keep his Islamic terms in the translation:** Kaaba, namaz, Mustafa, Quran, and the like. Do not replace them with
+  general spiritual words.
+- **Name the verse or hadith he is drawing on** where it can be found, and say so when it could not be.
+
 ## 5. Record what the study found (the sijill)
 End a study with a findings block for `sijill/entries/` (JSON lines; format and registries in docs/sijill/README.md):
 the source_event examined (speaker, date), each inference tested, each voice's position on it (affirms / qualifies /
