@@ -57,12 +57,34 @@ attar.ushturnama.us	Ushtur-nama (attributed to 'Attar)		ganjoor	0
 attar.wuslatnama.ws	Wuslat-nama (attributed to 'Attar)		ganjoor	0			
 awhad.rubaiyat.rb	Awhad al-Din Kirmani, ruba'is		ganjoor	0			
 bahawalad.maarif.j	Baha' Walad, Ma'arif		ganjoor	0			
+cilal.0234CaliIbnMadini.Cilal	ʿAli ibn al-Madini: Cilal	234	typed	0			
+cilal.0241IbnHanbal.CilalWaMacrifa	Ahmad ibn Hanbal: CilalWaMacrifa	241	typed	0			
+cilal.0279Tirmidhi.CilalKabir	al-Tirmidhi: CilalKabir	279	typed	0			
+cilal.0322AbuJacfarCuqayli.DucafaKabir	al-ʿUqayli: DucafaKabir	322	typed	0			
+cilal.0327IbnAbiHatimRazi.CilalHadith	Ibn Abi Hatim: CilalHadith	327	typed	0			
+cilal.0354IbnHibbanBusti.Majruhin	Ibn Hibban: Majruhin	354	typed	0			
+cilal.0365IbnCadiJurjani.KamilFiDucafa	Ibn ʿAdi: KamilFiDucafa	365	typed	0			
+cilal.0385Daraqutni.CilalWarida	al-Daraqutni: CilalWarida	385	typed	0			
 consensus.0319IbnMundhirNaysaburi.AwsatFiSunan	Ibn al-Mundhir: AwsatFiSunan	319	typed	0			
 consensus.0319IbnMundhirNaysaburi.Ijmac	Ibn al-Mundhir: Ijmac	319	typed	0			
 consensus.0319IbnMundhirNaysaburi.IshrafCalaMadhahib	Ibn al-Mundhir: IshrafCalaMadhahib	319	typed	0			
 consensus.0456IbnHazm.MuhallaBiAthar	Ibn Ḥazm: MuhallaBiAthar	456	typed	0			
 consensus.0595IbnRushdHafid.BidayatMujtahid	Ibn Rushd: BidayatMujtahid	595	typed	0			
 critics.0728IbnTaymiyya.MajmucFatawa	Ibn Taymiyya: MajmucFatawa	728	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.BudurBazigha	Shah Wali Allah al-Dihlawi: BudurBazigha	1176	ocr_uncorrected	0	0/335		
+dihlawi.1176ShahWaliAllahDihlawi.CiqdJayyid	Shah Wali Allah al-Dihlawi: CiqdJayyid	1176	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.DhabbIbnTaymiyya	Shah Wali Allah al-Dihlawi: DhabbIbnTaymiyya	1176	ocr_uncorrected	0	0/50		
+dihlawi.1176ShahWaliAllahDihlawi.FathKhabir	Shah Wali Allah al-Dihlawi: FathKhabir	1176	ocr_uncorrected	0	0/187		
+dihlawi.1176ShahWaliAllahDihlawi.FawzKabir	Shah Wali Allah al-Dihlawi: FawzKabir	1176	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.HujjatAllahBaligha	Shah Wali Allah al-Dihlawi: HujjatAllahBaligha	1176	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.InsafFiBayan	Shah Wali Allah al-Dihlawi: InsafFiBayan	1176	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.Irshad	Shah Wali Allah al-Dihlawi: Irshad	1176	typed	0			
+dihlawi.1176ShahWaliAllahDihlawi.IzalatKhafa	Shah Wali Allah al-Dihlawi: IzalatKhafa	1176	ocr_uncorrected	0	0/2830		
+dihlawi.1176ShahWaliAllahDihlawi.KhayrKathir	Shah Wali Allah al-Dihlawi: KhayrKathir	1176	ocr_uncorrected	0	0/610		
+dihlawi.1176ShahWaliAllahDihlawi.Lamahat	Shah Wali Allah al-Dihlawi: Lamahat	1176	ocr_uncorrected	0	0/96		
+dihlawi.1176ShahWaliAllahDihlawi.Musawwa	Shah Wali Allah al-Dihlawi: Musawwa	1176	ocr_uncorrected	0	0/961		
+dihlawi.1176ShahWaliAllahDihlawi.RasailThalath	Shah Wali Allah al-Dihlawi: RasailThalath	1176	ocr_uncorrected	2	0/164		
+dihlawi.1176ShahWaliAllahDihlawi.SharhTarajimBukhari	Shah Wali Allah al-Dihlawi: SharhTarajimBukhari	1176	ocr_uncorrected	0	0/463		
 fitra.0463IbnCabdBarr.TamhidMuwatta	Ibn ʿAbd al-Barr: TamhidMuwatta	463	typed	0			
 fitra.0728IbnTaymiyya.DarTacarud	Ibn Taymiyya: DarTacarud	728	typed	0			
 fitra.0751IbnQayyimJawziyya.ShifaCalil	Ibn al-Qayyim: ShifaCalil	751	typed	0			
@@ -71,13 +93,29 @@ ghazali.ihya_with_iraqi	Ihya' 'ulum al-din, with al-'Iraqi's takhrij (al-Mughni 
 ghazali.kimiya.k	al-Ghazali, Kimiya-yi sa'adat	505	ganjoor	0			
 ghazali.mukashafa	Mukashafat al-qulub	505	shamela	0			
 grading.0405HakimNaysaburi.Mustadrak	al-Hakim, with al-Dhahabi's Talkhis: Mustadrak	405	typed	0			
+grading.0656IbnCabdQawiMundhiri.MukhtasarSunanAbiDawud	al-Mundhiri: MukhtasarSunanAbiDawud	656	typed	0			
+grading.0656IbnCabdQawiMundhiri.TarghibWaTarhib	al-Mundhiri: TarghibWaTarhib	656	typed	0			
+grading.0676Nawawi.KhulasatAhkam	al-Nawawi: KhulasatAhkam	676	typed	0			
+grading.0744IbnCabdHadi.MuharrirFiHadith	Ibn ʿAbd al-Hadi: MuharrirFiHadith	744	typed	0			
+grading.0744IbnCabdHadi.TanqihTahqiq	Ibn ʿAbd al-Hadi: TanqihTahqiq	744	typed	0			
 grading.0748Dhahabi.TalkhisMawducatIbnJawzi	al-Dhahabi: TalkhisMawducatIbnJawzi	748	typed	0			
 grading.0762IbnYusufZaylaci.NasbRaya	Jamal al-Din al-Zaylaʿi: NasbRaya	762	typed	0			
+grading.0762IbnYusufZaylaci.TakhrijAhadith	Jamal al-Din al-Zaylaʿi: TakhrijAhadith	762	typed	0			
+grading.0804IbnMulaqqin.BadrMunir	Ibn al-Mulaqqin: BadrMunir	804	typed	0			
+grading.0807NurDinHaythami.GhayatMaqsad	Nur al-Din al-Haythami: GhayatMaqsad	807	typed	0			
+grading.0807NurDinHaythami.KashfAstar	Nur al-Din al-Haythami: KashfAstar	807	typed	0			
 grading.0807NurDinHaythami.MajmacZawaid	Nur al-Din al-Haythami: MajmacZawaid	807	typed	0			
+grading.0807NurDinHaythami.MaqsadCali	Nur al-Din al-Haythami: MaqsadCali	807	typed	0			
+grading.0807NurDinHaythami.MawaridZaman	Nur al-Din al-Haythami: MawaridZaman	807	typed	0			
 grading.0840ShihabDinBusiri.IthafKhayra	Shihab al-Din al-Busiri: IthafKhayra	840	typed	0			
 grading.0840ShihabDinBusiri.MisbahZujaja	Shihab al-Din al-Busiri: MisbahZujaja	840	typed	0			
+grading.0852IbnHajarCasqalani.BulughMaram	Ibn Hajar al-Asqalani: BulughMaram	852	typed	0			
+grading.0852IbnHajarCasqalani.DirayaFiTakhrijAhadithHidaya	Ibn Hajar al-Asqalani: DirayaFiTakhrijAhadithHidaya	852	typed	0			
+grading.0852IbnHajarCasqalani.MatalibCaliya	Ibn Hajar al-Asqalani: MatalibCaliya	852	typed	0			
+grading.0852IbnHajarCasqalani.MukhtasarZawaidMusnadBazzar	Ibn Hajar al-Asqalani: MukhtasarZawaidMusnadBazzar	852	typed	0			
 grading.0852IbnHajarCasqalani.TalkhisHabir	Ibn Hajar al-Asqalani: TalkhisHabir	852	typed	0			
 grading.0902Sakhawi.MaqasidHasana	Shams al-Din al-Sakhawi: MaqasidHasana	902	typed	0			
+grading.0911Suyuti.JamicSaghir	al-Suyuti: JamicSaghir	911	typed	0			
 hadith.0241IbnHanbal.Musnad	Aḥmad ibn Ḥanbal: Musnad	241	typed	0			
 hadith.0255CabdAllahDarimi.Sunan	al-Dārimī: Sunan	255	typed	0			
 hadith.0256Bukhari.Sahih	al-Bukhārī: Sahih	256	typed	0			
@@ -94,6 +132,14 @@ hadith.0405HakimNaysaburi.Mustadrak	al-Ḥākim: Mustadrak	405	typed	0
 hadith.0510IbnMascudBaghawi.SharhSunna	al-Baghawī: SharhSunna	510	typed	0			
 hadith.0676Nawawi.ArbacunaNawawiyya	al-Nawawī: ArbacunaNawawiyya	676	typed	0			
 hadith.0676Nawawi.RiyadSalihin	al-Nawawī: RiyadSalihin	676	typed	0			
+hadith_extra.0204AbuDawudTayalisi.Musnad	Abu Dawud al-Tayalisi: Musnad	204	typed	0			
+hadith_extra.0219IbnZubayrHumaydi.Musnad	al-Humaydi: Musnad	219	typed	0			
+hadith_extra.0292AbuBakrBazzar.BahrZakhkhar	al-Bazzar: BahrZakhkhar	292	typed	0			
+hadith_extra.0307AbuYaclaMawsili.Musnad	Abu Yaʿla al-Mawsili: Musnad	307	typed	0			
+hadith_extra.0360Tabarani.MucjamAwsat	al-Tabarani: MucjamAwsat	360	typed	0			
+hadith_extra.0360Tabarani.MucjamSaghir	al-Tabarani: MucjamSaghir	360	typed	0			
+hadith_extra.0458Bayhaqi.ShucabIman	al-Bayhaqi: ShucabIman	458	typed	0			
+hadith_extra.0739CalaDinIbnBalban.Ihsan	Ibn Hibban, arranged by Ibn Balban: Ihsan	739	typed	0			
 hanafi.0189MuhammadShaybani.Asl	al-Shaybani: Asl	189	typed	0			
 hanafi.0189MuhammadShaybani.HujjaCalaAhlMadina	al-Shaybani: HujjaCalaAhlMadina	189	typed	0			
 hanafi.0189MuhammadShaybani.JamicSaghir	al-Shaybani: JamicSaghir	189	typed	0			
@@ -212,13 +258,35 @@ maliki.0767KhalilIbnIshaq.MukhtasarKhalil	Khalil: MukhtasarKhalil	767	typed	0
 maliki.0790IbnMusaGharnatiShatibi.Muwafaqat	al-Shatibi: Muwafaqat	790	typed	0			
 maliki.0954HattabRucayniMaghribi.MawahibJalil	al-Hattab: MawahibJalil	954	typed	0			
 maliki.1230IbnAhmadDasuqi.HashiyatCalaSharhKabir	al-Dasuqi: HashiyatCalaSharhKabir	1230	typed	0			
+mawduat.0507IbnQaysarani.MacrifatTadhkira	Ibn al-Qaysarani: MacrifatTadhkira	507	typed	0			
+mawduat.0507IbnQaysarani.TadhkiratMawducat	Ibn al-Qaysarani: TadhkiratMawducat	507	typed	0			
+mawduat.0543IbnIbrahimHamadhaniJurqani.Abatil	al-Jawraqani: Abatil	543	typed	0			
+mawduat.0597IbnJawzi.CilalMutanahiyya	Ibn al-Jawzi: CilalMutanahiyya	597	typed	0			
+mawduat.0650IbnMuhammadRadiDinSaghani.Mawducat	al-Saghani: Mawducat	650	typed	0			
+mawduat.0744IbnCabdHadi.RisalaLatifaFiAhadithDacifa	Ibn ʿAbd al-Hadi: RisalaLatifaFiAhadithDacifa	744	typed	0			
+mawduat.0911Suyuti.DurarMuntathira	al-Suyuti: DurarMuntathira	911	typed	0			
+mawduat.0963IbnMuhammadIbnCiraqKanani.TanzihSharica	Ibn ʿArraq: TanzihSharica	963	typed	0			
+mawduat.0986IbnCaliFattani.TadhkiratMawducat	al-Fattani: TadhkiratMawducat	986	typed	0			
+mawduat.1162IbnMuammadAbuFidaCajluni.KashfKhafa	al-ʿAjluni: KashfKhafa	1162	typed	0			
+mawduat.1255Shawkani.FawaidMajmuca	al-Shawkani: FawaidMajmuca	1255	typed	0			
 maybudi.kashf.t	Maybudi, Kashf al-asrar wa 'uddat al-abrar		ganjoor	0			
+modern.0911Suyuti.SahihWaDacif	al-Albani (on al-Suyuti's al-Jamiʿ al-saghir): SahihWaDacif	911	typed	0			
 modern.1377AhmadMuhammadShakir.BacithHathith	Ahmad Muhammad Shakir: BacithHathith	1377	typed	0			
 modern.1420Albani.SilsilaDacifa	Muhammad Nasir al-Din al-Albani: SilsilaDacifa	1420	ocr_uncorrected	0	0/11857		
 modern.1420Albani.SilsilaSahiha	Muhammad Nasir al-Din al-Albani: SilsilaSahiha	1420	ocr_uncorrected	0	0/7547		
 modern.1420MuhammadNasirDinAlbani.DacifAdabMufrad	Muhammad Nasir al-Din al-Albani: DacifAdabMufrad	1420	typed	0			
 modern.1420MuhammadNasirDinAlbani.SahihAdabMufrad	Muhammad Nasir al-Din al-Albani: SahihAdabMufrad	1420	typed	0			
 modern.1420MuhammadNasirDinAlbani.SahihWaDacifSunanTirmidhi	Muhammad Nasir al-Din al-Albani: SahihWaDacifSunanTirmidhi	1420	typed	0			
+mustalah.0360Ramhurmuzi.MuhaddithFasil	al-Ramahurmuzi: MuhaddithFasil	360	typed	0			
+mustalah.0405HakimNaysaburi.MacrifatCulumHadith	al-Hakim: MacrifatCulumHadith	405	typed	0			
+mustalah.0463KhatibBaghdadi.KifayaFiCilmRiwaya	al-Khatib al-Baghdadi: KifayaFiCilmRiwaya	463	typed	0			
+mustalah.0643IbnSalahShahrazuri.MuqaddimatCulumHadith	Ibn al-Salah: MuqaddimatCulumHadith	643	typed	0			
+mustalah.0676Nawawi.Taqrib	al-Nawawi: Taqrib	676	typed	0			
+mustalah.0806IbnHusaynZaynDinCiraqi.AlfiyyatTabsira	al-ʿIraqi: AlfiyyatTabsira	806	typed	0			
+mustalah.0852IbnHajarCasqalani.NukatCalaIbnSalah	Ibn Hajar al-Asqalani: NukatCalaIbnSalah	852	typed	0			
+mustalah.0852IbnHajarCasqalani.NukhbatFikar	Ibn Hajar al-Asqalani: NukhbatFikar	852	typed	0			
+mustalah.0852IbnHajarCasqalani.NuzhatNazar	Ibn Hajar al-Asqalani: NuzhatNazar	852	typed	0			
+mustalah.0911Suyuti.TadribRawi	al-Suyuti: TadribRawi	911	typed	0			
 nur.0375IkhwanSafa.Rasail	Ikhwan al-Safa: Rasail	375	typed	0			
 nur.0428IbnSina.ShifaIlahiyyat	Ibn Sina: ShifaIlahiyyat	428	typed	0			
 nur.0428IbnSina.ShifaTabiciyyat	Ibn Sina: ShifaTabiciyyat	428	typed	0			
@@ -249,12 +317,12 @@ rijal.0742Mizzi.TahdhibKamal	al-Mizzī: TahdhibKamal	742	typed	0
 rijal.0748Dhahabi.MizanIctidal	al-Dhahabī: MizanIctidal	748	typed	0			
 rijal.0852IbnHajarCasqalani.FathBari	Ibn Ḥajar: FathBari	852	typed	0			
 rijal.0852IbnHajarCasqalani.TaqribTahdhib	Ibn Ḥajar: TaqribTahdhib	852	typed	0			
-rumi.diwan.gh	Divan-i Shams: ghazals		ganjoor	0			
-rumi.diwan.ms	Divan-i Shams: mustadrakat		ganjoor	0			
-rumi.diwan.rb	Divan-i Shams: quatrains		ganjoor	0			
-rumi.diwan.tj	Divan-i Shams: tarji'at		ganjoor	0			
-rumi.fihi.d	Fihi ma fihi		ganjoor	0			
-rumi.majalis.m	Majalis-i sab'a		ganjoor	0			
+rumi.diwan.gh	Divan-i Shams: ghazals	672	ganjoor	0			
+rumi.diwan.ms	Divan-i Shams: mustadrakat	672	ganjoor	0			
+rumi.diwan.rb	Divan-i Shams: quatrains	672	ganjoor	0			
+rumi.diwan.tj	Divan-i Shams: tarji'at	672	ganjoor	0			
+rumi.fihi.d	Fihi ma fihi	672	ganjoor	0			
+rumi.majalis.m	Majalis-i sab'a	672	ganjoor	0			
 sahaba.0230IbnSacd.TabaqatKubra	Ibn Saʿd: TabaqatKubra	230	typed	0			
 sahaba.0463IbnCabdBarr.IsticabFiMacrifatAshab	Ibn ʿAbd al-Barr: IsticabFiMacrifatAshab	463	typed	0			
 sahaba.0630IbnAthirCizzDin.UsdGhaba	Ibn al-Athīr: UsdGhaba	630	typed	0			

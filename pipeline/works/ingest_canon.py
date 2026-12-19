@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ingest_canon.py - v35: one reusable importer for a canon of works from OpenITI and/or archive.org. Never retyped.
+ingest_canon.py - v35 (v56: forced OpenITI versions need no metadata file): one reusable importer for a canon of works from OpenITI and/or archive.org. Never retyped.
 Generalises ingest_asma_canon.py (OpenITI) and ingest_archive_works.py (archive.org scans) so a new canon needs
 only a catalog, not a new script; unlike ingest_archive_works.py it builds only the canon it is given.
 
@@ -73,7 +73,19 @@ def pin(repo, canon, meta_csv):
         for r in csv.DictReader(open(meta_csv, encoding="utf-8"), delimiter="\t"): by[r["book"]].append(r)
     heads, pins = {}, {}
     for c in rows(repo, canon):
-        if c["source"] == "openiti":
+        if c["source"] == "openiti" and c.get("version") and not by[c["book"]]:
+            # v56: a forced version needs no metadata file: the OpenITI repo is the 25-year block of the death year
+            # (1176 -> 1200AH) and the path follows the URI. Automatic OCR (AOCP) versions are marked uncorrected.
+            d = int(c["book"][:4]); rp = f"{((d + 24) // 25) * 25:04d}AH"; au = c["book"].split(".")[0]
+            path = f"data/{au}/{c['book']}/{c['version']}"
+            if rp not in heads:
+                heads[rp] = subprocess.check_output(["git", "ls-remote", f"https://github.com/OpenITI/{rp}.git", "HEAD"], text=True).split()[0]
+            raw = fetch(f"https://raw.githubusercontent.com/OpenITI/{rp}/{heads[rp]}/{path}")
+            pins[c["book"]] = {"version": c["version"], "repo": rp, "commit": heads[rp], "path": path,
+                               "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw),
+                               "source_type": "ocr_uncorrected" if ".AOCP" in c["version"] else "typed"}
+            print(c["book"], c["version"], len(raw), flush=True)
+        elif c["source"] == "openiti":
             vs = by[c["book"]]
             if not vs: sys.exit(f"not in OpenITI metadata: {c['book']}")
             v = next(v for v in vs if v["versionUri"] == c["version"]) if c.get("version") else \

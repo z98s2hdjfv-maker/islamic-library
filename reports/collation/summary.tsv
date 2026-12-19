@@ -1,5 +1,7 @@
 work	witness	relation	records	aligned	pct_aligned	mean_agreement	pct_corroborated_ge85	pct_divergent_lt60
 aflaki.manaqib.yazici_ocr	aflaki_b	other_edition	1236	1184	95.8	0.649	0.3	26.6
+dihlawi.1176ShahWaliAllahDihlawi.RasailThalath	rasail_shamela	other_edition	164	149	90.9	0.602	0.0	36.6
+dihlawi.1176ShahWaliAllahDihlawi.RasailThalath	fadl_mubin_ed	other_edition	164	57	34.8	0.265	0.0	34.8
 hanafi.0321Tahawi.Mukhtasar	tahawi_kraken2021	other_edition	3262	2502	76.7	0.798	34.7	7.9
 ibnarabi.fusus.nizamaldin_ocr	fusus_textlayer	same_edition_rescan	499	465	93.2	0.625	2.0	27.3
 ibnarabi.fusus.nizamaldin_ocr	fusus_kraken	other_edition	499	381	76.4	0.416	0.0	68.5

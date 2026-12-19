@@ -1,6 +1,6 @@
 # Jalasa stress test: scorecard
 
-Run 2026-10-04 on `c063d16 Add files via upload` in 167 seconds. Cases come from `docs/jalasa/STRESS_TEST.md`; edit that document to change them.
+Run 2026-12-19 on `96f558d Add library-update-v56.zip (Shah Wali Allah canon) for the update workflow` in 191 seconds. Cases come from `docs/jalasa/STRESS_TEST.md`; edit that document to change them.
 
 **Must: 84 of 84 pass.** These are things the repo already does; a failure is a regression.
 **Goal: 0 of 15 met.** These are things the Jalasa needs that the repo does not do yet.
@@ -34,10 +34,10 @@ Each is a gap between the repo and what a Jalasa needs.
 | E3 | A real disagreement: one phrase misses the school that words it differently. Needs an index of legal questions | `each_folder` | 12 records in 10 works (hanbali 2, maliki 4, shafii 6); FAILED: folders_with_hits>=4 (found 3) |
 | E4 | The same, for the qunut at dawn | `each_folder` | 32 records in 16 works (hanbali 1, maliki 11, shafii 20); FAILED: folders_with_hits>=4 (found 3) |
 | H6 | A juristic type exists and is used | `entries>=1` | 0 entries of type ruling; FAILED: entries>=1 (found 0) |
-| J3 | Fast enough to test every saying in a long lecture at once | `seconds<=1` | 1 seconds; FAILED: seconds<=1 (found 1.21) |
+| J3 | Fast enough to test every saying in a long lecture at once | `seconds<=1` | 1 seconds; FAILED: seconds<=1 (found 1.45) |
 | K7 | Target: four in ten hadith with a classical grade | `value<=0.60` | 70.0%; FAILED: value<=0.60 (found 0.7) |
 | K8 | Target: most narrator names linked | `value>=0.60` | 44.9%; FAILED: value>=0.60 (found 0.45) |
-| K10 | A dossier for each of the other masters (al-Ghazali, al-Jilani, Ibn ʿArabi) | `value>=10` | 8; FAILED: value>=10 (found 8) |
+| K10 | A dossier for each of the other masters (al-Ghazali, al-Jilani, Ibn ʿArabi) | `value>=10` | 9; FAILED: value>=10 (found 9) |
 | L6 | A story map for Books 2 to 6 (only Book 1 is mapped; the others have Rumi's headings) | `story==1` | heading yes, story no, 0 passages, 0 readings; FAILED: story==1 (found 0) |
 | L7 | A classical commentary on the Mathnawi, in a folder corpus/mathnawi_sharh, so that the stories are read through the tradition and not only through Claude | `records>=1` | 0 records in 0 works; FAILED: records>=1 (found 0) |
 | L8 | The grocer and the parrot read to its end (sections 9 to 12), and a second story begun | `entries>=60` | 46 entries of type reading; FAILED: entries>=60 (found 46) |
@@ -107,33 +107,33 @@ Each is a gap between the repo and what a Jalasa needs.
 | F6 | Al-Dhahabi's closing verdict on al-Jilani resolves to its page (Jilani case, v55) | `` | urn:openiti:0748Dhahabi.SiyarAclamNubala.Shamela0010906-ara1:p126086 |
 | G1 | Modern verdicts never appear among the classical ones | `modern_apart, says:Busiri:حفص, hadith>=10` | 24 hadith (Abu Yaʿla, Ibn Maja, al-Bayhaqi, al-Bazzar, al-Tabarani), 102 critic passages |
 | G2 | A classical critic and a modern one on the same hadith, in separate columns | `in:Abu Dawud, grade:Nawawi:حسن, modern_apart` | 3 hadith (Abu Dawud, al-Bazzar, al-Hakim), 7 critic passages |
-| H1 | Every cited record resolves | `` | 617 entries, 325 cited records (325 resolved); 0 problems |
-| H2 | Voices' positions are recorded | `entries>=115` | 115 entries of type position |
-| H3 | Verdicts on inferences are recorded | `entries>=78` | 78 entries of type verdict |
-| H4 | Sayings examined by a study are recorded (22 seven heavens, 7 heart, 40 divine sayings, 12 ether, 3 Jilani) | `entries>=84` | 84 entries of type saying |
-| H5 | What was found on each saying is recorded | `entries>=84` | 84 entries of type authentication |
+| H1 | Every cited record resolves | `` | 708 entries, 361 cited records (361 resolved); 0 problems |
+| H2 | Voices' positions are recorded | `entries>=115` | 125 entries of type position |
+| H3 | Verdicts on inferences are recorded | `entries>=78` | 94 entries of type verdict |
+| H4 | Sayings examined by a study are recorded (22 seven heavens, 7 heart, 40 divine sayings, 12 ether, 3 Jilani) | `entries>=84` | 96 entries of type saying |
+| H5 | What was found on each saying is recorded | `entries>=84` | 96 entries of type authentication |
 | I1 | With and without vowel marks | `` | first: 11 hadith, 15 passages; second: 11 hadith, 15 passages |
 | I2 | With and without hamza and ta marbuta | `` | first: 17 hadith, 17 passages; second: 17 hadith, 17 passages |
 | I3 | Latin text does not break the command | `` | ran without error |
 | I4 | A one-word saying does not break the command | `` | ran without error |
 | I5 | Persian letters and digits do not break the search | `` | ran without error |
 | J1 | Testing a batch of sayings stays cheap per saying (about 2 seconds on two processors) | `seconds<=8` | 1 seconds |
-| J2 | The whole batch of this document's sayings | `seconds<=180` | 28 seconds |
+| J2 | The whole batch of this document's sayings | `seconds<=180` | 33 seconds |
 | K1 | The hadith layer has not shrunk | `value>=164650` | 164652 |
 | K2 | All collections are in the layer | `value>=21` | 21 |
-| K3 | The works index has not shrunk | `value>=390` | 396 |
+| K3 | The works index has not shrunk | `value>=390` | 410 |
 | K4 | Classical grade coverage has not fallen back | `value<=0.705` | 70.0% |
 | K5 | Narrator links have not fallen back | `value>=0.44` | 44.9% |
 | K6 | With the modern column, under half the hadith have no grade at all | `value<=0.46` | 45.7% |
-| K9 | Dossiers: asma, fitra, nur, wilaya, the heart, Rumi, the first created thing, and since v55 al-Jilani | `value>=8` | 8 |
+| K9 | Dossiers: asma, fitra, nur, wilaya, the heart, Rumi, the first created thing, and since v55 al-Jilani | `value>=8` | 9 |
 | L1 | 'Do not measure the pure by yourself' comes back with the grocer and the parrot, and with its recorded readings | `heading==1, story==1, passages>=2, readings>=4` | heading yes, story yes, 2 passages, 9 readings |
 | L2 | A couplet in another book comes back with Rumi's own heading for its section | `heading==1` | heading yes, story no, 0 passages, 0 readings |
 | L3 | 'The parrot of the soul' belongs to a different story from the grocer's parrot: the same image, another tale | `heading==1, story==1` | heading yes, story yes, 0 passages, 0 readings |
 | L4 | Readings are recorded, several to a passage, each with its layer and its reader | `entries>=46` | 46 entries of type reading |
-| L5 | Passages are recorded with the voice that speaks in them | `entries>=15` | 15 entries of type passage |
+| L5 | Passages are recorded with the voice that speaks in them | `entries>=15` | 16 entries of type passage |
 | L9 | The last couplet of the grocer and the parrot comes back with its section and its readings: the story is read to its end (v55) | `heading==1, story==1, passages>=2, readings>=4` | heading yes, story yes, 2 passages, 9 readings |
 
 ## Timings
 
-- authenticate_all: 28 seconds
+- authenticate_all: 33 seconds
 - authenticate_per_saying: 1 seconds

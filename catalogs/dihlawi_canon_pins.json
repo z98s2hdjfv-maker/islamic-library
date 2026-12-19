@@ -1,0 +1,179 @@
+{
+ "pinned": "2026-11-11",
+ "works": {
+  "1176ShahWaliAllahDihlawi.HujjatAllahBaligha": {
+   "version": "1176ShahWaliAllahDihlawi.HujjatAllahBaligha.Shamela0000773-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.HujjatAllahBaligha/1176ShahWaliAllahDihlawi.HujjatAllahBaligha.Shamela0000773-ara1",
+   "sha256": "cab3978c8215296c379f756e3ca9ed2ffb785a0e3a0abec946a96b5716d3adc9",
+   "bytes": 1921902,
+   "source_type": "typed"
+  },
+  "1176ShahWaliAllahDihlawi.InsafFiBayan": {
+   "version": "1176ShahWaliAllahDihlawi.InsafFiBayan.Shamela0000422-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.InsafFiBayan/1176ShahWaliAllahDihlawi.InsafFiBayan.Shamela0000422-ara1",
+   "sha256": "4df88e7a8880ae4fe6dd1994245af61eaf3ab88f30616afaa7fb866e5f322fca",
+   "bytes": 150807,
+   "source_type": "typed"
+  },
+  "1176ShahWaliAllahDihlawi.CiqdJayyid": {
+   "version": "1176ShahWaliAllahDihlawi.CiqdJayyid.Shamela0006357-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.CiqdJayyid/1176ShahWaliAllahDihlawi.CiqdJayyid.Shamela0006357-ara1",
+   "sha256": "bf54913ffd560abbe352dc7b05dddf8918363ada52f10008a605d4426c0afb26",
+   "bytes": 111658,
+   "source_type": "typed"
+  },
+  "1176ShahWaliAllahDihlawi.FawzKabir": {
+   "version": "1176ShahWaliAllahDihlawi.FawzKabir.Shamela0009964-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.FawzKabir/1176ShahWaliAllahDihlawi.FawzKabir.Shamela0009964-ara1",
+   "sha256": "b9cfa3f23111bb9735205e4ebd5c1a1c48160f8cd20fe2416f646f870d66d34d",
+   "bytes": 229899,
+   "source_type": "typed"
+  },
+  "1176ShahWaliAllahDihlawi.KhayrKathir": {
+   "version": "1176ShahWaliAllahDihlawi.KhayrKathir.AOCP20251104153-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.KhayrKathir/1176ShahWaliAllahDihlawi.KhayrKathir.AOCP20251104153-ara1",
+   "sha256": "7b6f54052da71b02c49324f10edaa32353bae6dccb700e78ca11b5e5b0feda4c",
+   "bytes": 321876,
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.Irshad": {
+   "version": "1176ShahWaliAllahDihlawi.Irshad.ShamAY0037252-ara1",
+   "repo": "1200AH",
+   "commit": "87a474ec27f0104af9bb0582f9c5561009c20e31",
+   "path": "data/1176ShahWaliAllahDihlawi/1176ShahWaliAllahDihlawi.Irshad/1176ShahWaliAllahDihlawi.Irshad.ShamAY0037252-ara1",
+   "sha256": "ad3a24b5ed251c6d7aed561b2c6d9141353a6bc9ce686eb98b937fb2abc65218",
+   "bytes": 81761,
+   "source_type": "typed"
+  },
+  "1176ShahWaliAllahDihlawi.Musawwa": {
+   "item": "20191216_20191216_1102",
+   "volumes": [
+    {
+     "base": "المسوى شرح الموطأ الدهلوي",
+     "text": "bf66af247e5d579e9c87099eb028e573",
+     "index": "26bce3e2d9a98c636e87fecd45d04d7d",
+     "pages": "c3e0149ef021d5682a404285770dbfca"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.IzalatKhafa": {
+   "item": "ikhafa2_202004",
+   "volumes": [
+    {
+     "base": "ازالة الخفاء عن خلافة الخلفاء - الدهلوي/ikhafa1",
+     "text": "5ed4cd359e85e61fb3590ca96dee5e3b",
+     "index": "aeb45bd602973c8a1bc3a2ba50cf45b2",
+     "pages": "c0c5934dbdffa633db2f887c08f36522"
+    },
+    {
+     "base": "ازالة الخفاء عن خلافة الخلفاء - الدهلوي/ikhafa2",
+     "text": "0d78c8a69facc0558560b642260498de",
+     "index": "9f6d96558366a44f1ee7f496c981d3b7",
+     "pages": "0aa838c7ad31565195dd0ed63219f8cf"
+    },
+    {
+     "base": "ازالة الخفاء عن خلافة الخلفاء - الدهلوي/ikhafa3",
+     "text": "3d3432cb9da32cb542061a0ee77123cd",
+     "index": "c12eb82007fb143df85a5872d7b6b84f",
+     "pages": "0c219c9ecf1588525c919fcc178492fa"
+    },
+    {
+     "base": "ازالة الخفاء عن خلافة الخلفاء - الدهلوي/ikhafa4",
+     "text": "e903fad95a016e6e2374a37ede2f3242",
+     "index": "06001de9bab0d698353b585c1faa9a80",
+     "pages": "65f3cd68793b0c8494af231b992c940f"
+    },
+    {
+     "base": "ازالة الخفاء عن خلافة الخلفاء - الدهلوي/ikhafa5",
+     "text": "7463e83c0674e3c4bbee2cd6817a81ea",
+     "index": "7be35468d706f69e821bbe35fd765f57",
+     "pages": "502c8127f09b35b791cf9071a8006a8b"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.BudurBazigha": {
+   "item": "TOOBAA-al-bador-ul-bazigha-arabic-book-imam-shah-waliullah-dehlvi",
+   "volumes": [
+    {
+     "base": "AL BADOR UL BAZIGHA ARABIC BOOK IMAM SHAH WALIULLAH DEHLVI",
+     "text": "c6dcfdcede18d76dce13bc4b581a5a59",
+     "index": "e8bc2816ae98e80dc8c9770c52c99c3f",
+     "pages": "bc1a5c8e32d670dbf62bebf2ad40ea68"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.RasailThalath": {
+   "item": "20230127_20230127_0520",
+   "volumes": [
+    {
+     "base": "الرسائل الثلاث- المسلسلات للشاه ولي الله الدهلوي",
+     "text": "558b376bd7e083bbff71256e4951e346",
+     "index": "5e2b79c3caf1a5c880dfe7ff7a77466c",
+     "pages": "8c12b353534a98ffd0590b81e2a7f8d5"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.SharhTarajimBukhari": {
+   "item": "2724_20250830",
+   "volumes": [
+    {
+     "base": "2724 - صحيح البخاري - شرح تراجم أبواب البخاري   كتاب  اقرا  اونلاين",
+     "text": "68645df659f42d63ca60d1f7fb6f06f8",
+     "index": "5af577702a7b49eaac1cf8c5d0192e3b",
+     "pages": "ee90310436098833fb1b4f666617b65e"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.FathKhabir": {
+   "item": "usul-tafsir",
+   "volumes": [
+    {
+     "base": "Usul_Tafsir",
+     "text": "215cbdbae1ffc47f879a16ff504741da",
+     "index": "9acd162c76fe87099eecc1f86f5c5a29",
+     "pages": "6f60a78b1d8cebb3d48a7b078659e2b2"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.Lamahat": {
+   "item": "books-by-shah-waliullah-muhaddith-dehlawi-ra",
+   "volumes": [
+    {
+     "base": "lamhat-shah-waliullah-mohaddis-delhvi-ebooks",
+     "text": "366853bc723ffb5f305e6c98ac203564",
+     "index": "50c64fe32241daefb86d7333c92baa42",
+     "pages": "2d3913f47a8b2380911b30db0581cae6"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  },
+  "1176ShahWaliAllahDihlawi.DhabbIbnTaymiyya": {
+   "item": "1176_20240106",
+   "volumes": [
+    {
+     "base": "رسالة في الذب عن شيخ الإسلام ابن تيمية للعلامة الشيخ الشاه ولي الله الدهلوي (ت. 1176هـ) تحقيق ودراسة - عبد الرحمن بن صالح الذيب",
+     "text": "37e952b54276543a76b2d885432c266d",
+     "index": "e0b1cb7c730ca44d63e5b6dafb04e727",
+     "pages": "744aa96b73413afe7293bc82158849ce"
+    }
+   ],
+   "source_type": "ocr_uncorrected"
+  }
+ }
+}

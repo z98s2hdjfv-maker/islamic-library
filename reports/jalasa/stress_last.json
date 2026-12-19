@@ -1,7 +1,7 @@
 {
- "date": "2026-10-04",
- "commit": "c063d16 Add files via upload",
- "seconds": 167,
+ "date": "2026-12-19",
+ "commit": "96f558d Add library-update-v56.zip (Shah Wali Allah canon) for the update workflow",
+ "seconds": 191,
  "must": [
   84,
   84
@@ -11,8 +11,8 @@
   15
  ],
  "timing": {
-  "authenticate_all": 27.7,
-  "authenticate_per_saying": 1.2
+  "authenticate_all": 33.4,
+  "authenticate_per_saying": 1.5
  },
  "results": [
   {
@@ -549,7 +549,7 @@
    "check": "sijill",
    "section": "H. The sijill: recording what the council found",
    "ok": true,
-   "found": "617 entries, 325 cited records (325 resolved); 0 problems"
+   "found": "708 entries, 361 cited records (361 resolved); 0 problems"
   },
   {
    "id": "H2",
@@ -557,7 +557,7 @@
    "check": "sijill",
    "section": "H. The sijill: recording what the council found",
    "ok": true,
-   "found": "115 entries of type position"
+   "found": "125 entries of type position"
   },
   {
    "id": "H3",
@@ -565,7 +565,7 @@
    "check": "sijill",
    "section": "H. The sijill: recording what the council found",
    "ok": true,
-   "found": "78 entries of type verdict"
+   "found": "94 entries of type verdict"
   },
   {
    "id": "H4",
@@ -573,7 +573,7 @@
    "check": "sijill",
    "section": "H. The sijill: recording what the council found",
    "ok": true,
-   "found": "84 entries of type saying"
+   "found": "96 entries of type saying"
   },
   {
    "id": "H5",
@@ -581,7 +581,7 @@
    "check": "sijill",
    "section": "H. The sijill: recording what the council found",
    "ok": true,
-   "found": "84 entries of type authentication"
+   "found": "96 entries of type authentication"
   },
   {
    "id": "H6",
@@ -645,7 +645,7 @@
    "check": "time",
    "section": "J. Speed",
    "ok": true,
-   "found": "28 seconds"
+   "found": "33 seconds"
   },
   {
    "id": "J3",
@@ -653,7 +653,7 @@
    "check": "time",
    "section": "J. Speed",
    "ok": false,
-   "found": "1 seconds; FAILED: seconds<=1 (found 1.21)"
+   "found": "1 seconds; FAILED: seconds<=1 (found 1.45)"
   },
   {
    "id": "K1",
@@ -677,7 +677,7 @@
    "check": "metric",
    "section": "K. Size and coverage",
    "ok": true,
-   "found": "396"
+   "found": "410"
   },
   {
    "id": "K4",
@@ -725,7 +725,7 @@
    "check": "metric",
    "section": "K. Size and coverage",
    "ok": true,
-   "found": "8"
+   "found": "9"
   },
   {
    "id": "K10",
@@ -733,7 +733,7 @@
    "check": "metric",
    "section": "K. Size and coverage",
    "ok": false,
-   "found": "8; FAILED: value>=10 (found 8)"
+   "found": "9; FAILED: value>=10 (found 9)"
   },
   {
    "id": "L1",
@@ -773,7 +773,7 @@
    "check": "sijill",
    "section": "L. The masters' stories: voice and layers of meaning",
    "ok": true,
-   "found": "15 entries of type passage"
+   "found": "16 entries of type passage"
   },
   {
    "id": "L9",
