@@ -2,6 +2,8 @@
 
 _Generated; what the studies could not settle, and what would settle it._
 
+- **What do al-Sakhawi, al-Qari and al-ʿAjluni conclude on 'this world is the farm of the Hereafter'?** (draft). Their entries were found and cited, not read. Needs: read the three passages and record each critic's words
+- **What do Ibn ʿArabi and the four caliphs say of the trust and of life in this world?** (draft). Their seats were not searched in this study. Needs: a study: Ibn ʿArabi on 33:72 in the Futuhat; the caliphs' own statements (do list item 16)
 - **What are al-Tabari's readings of 'He taught Adam the names'?** (draft).  Needs: a reading of Tafsir 1:489-511 (do list item 47)
 - **What do the commentators do with the conflict between the water, the Pen, the Throne and the dust?** (draft). The council gives four answers; see docs/dossiers/first_created.md. Needs: a study (do list item 49)
 - **What do the library's seven works say of Hermes and Idris?** (draft). The passages were counted, not read (al-Tabari's Tarikh, al-Alusi, al-Suhrawardi, the Ikhwan, al-Qaysari, al-Fanari, al-Dhahabi). Needs: a study (do list item 46)
@@ -27,6 +29,11 @@ _Generated; what the studies could not settle, and what would settle it._
 - **Can a prophet's miracle, such as raising the dead, appear as a saint's karama?** (draft). The video says the scholars are clear. Not read. Needs: a study: al-Qushayri and the creed commentaries (do list item 74)
 - **Where does the scheme of seven stages of the soul first appear?** (draft). Found only in Sirr al-asrar (doubtful). Needs: a study (do list item 73)
 - **How does the commentary tradition read the grocer and the parrot?** (draft). Every reading recorded so far is Rumi's own stated moral, Housam's or Claude's. No classical commentary on the Mathnawi is in the library. Needs: a classical commentary on the Mathnawi (do list item 58)
+- **Does al-Khattabi gloss qarn as 'a people who arise after others have passed'?** (draft). The research report says Ibn Hajar quotes this at Fath al-Bari 13:47. Claude had reported the generation reading as not found in the commentaries read. If it is there, the verdict on the two horns should be revised toward the lecture. Needs: read the whole record at Fath al-Bari 13:47 and al-Nawawi on the two horns (al-Minhaj)
+- **What do ʿAli and the masters say of the Khawarij?** (draft). The caliphs' and the Sufi masters' seats were not searched. ʿAli's dealings with the Khawarij are the first place to look. Needs: a study (do list item 16)
+- **Who gave the lecture?** (draft). A second analysis names Dr. Umar Faruq Abd-Allah. Housam has not confirmed it. Needs: Housam's confirmation
+- **Was Yamama counted within Najd in the Prophet's time?** (draft). The research report says the oldest scheme (Hisham al-Kalbi, carried by al-Hamdani and Yaqut) puts Yamama in al-ʿArud, apart from Najd, that Yaqut (d. 626) counts it in Najd, and that the chief of Yamama was taken by riders sent 'toward Najd' (al-Bukhari). None of this is checked in the library. Needs: Yaqut's Muʿjam al-buldan, al-Hamdani's Sifat Jazirat al-ʿArab and al-Bakri in the library, or added to it
+- **Where does 'the destruction of this religion will be in Yamama' come from?** (draft). Not found as a hadith. The research report points to later polemical works without chains. Needs: the lecture's own source, or the polemical works in a clearly labelled late layer
 - **Mathnawi 1:314: 'his face is itself the Friend's face' or 'his face is only his own face'?** (draft). The Persian allows both. Housam's reading follows the first. No commentary in the library decides. Needs: a classical commentary on the Mathnawi (do list item 58)
 - **What do the seats say of 'one with the Creator' and 'the face who is the face'?** (draft). Housam's wordings from the end of the journey. Nearness is affirmed by all; union is language the critics reject. Neither the masters' nor the critics' words were searched for this reading. Needs: a study: Ibn Taymiyya, al-Jilani, Ibn ʿArabi and Rumi on nearness and union
 - **How do the commentators read 'I am as My servant thinks of Me'?** (draft). Only Rumi's and Ibn ʿArabi's readings were fetched; the plainer reading, good opinion of Allah, was not. Needs: a study of the commentaries on al-Bukhari and Muslim
@@ -35,6 +42,8 @@ _Generated; what the studies could not settle, and what would settle it._
 - **Who narrates sayings 1 and 11 in Ibn ʿArabi's own book?** (draft).  Needs: Ibn ʿArabi's Mishkat al-anwar (do list item 36)
 - **Does Ibn ʿArabi say that the Prophet marked each divine saying for his Companions?** (draft). The lecture cites the book's appendix. Needs: Ibn ʿArabi's Mishkat al-anwar
 - **What is the standing of the remaining 61 sayings of the Mishkat?** (draft). The lecture covered only the first forty. Needs: Ibn ʿArabi's Mishkat al-anwar
+- **What do the sources say of Rumi as a Hanafi jurist?** (draft). Affirmed from general knowledge only. The biographical sources of his circle are not in the library. Needs: Aflaki's Manaqib and Rumi's Maktubat (do list item 19)
+- **Are the volume and sales figures right?** (draft). Not verified. Needs: a publisher's or press source
 
 ## Answered
 
