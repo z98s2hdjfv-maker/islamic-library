@@ -6,7 +6,7 @@ Housam asks for a patch (the next one is v57).
 **Master copy:** `docs/DO_LIST.md` in the repo (since 2026-12-20). The Project doc "DO LIST.md" is a mirror: Claude edits
 the repo file, pushes it, then uploads the same file to the Project in the same turn. Edit the repo copy, not the mirror.
 
-Last updated: 2026-12-20 (evening). **Repo at v56** (applied 2026-12-19, workflow run 50516471008) plus direct pushes: 055f447 and c116aeb (three ledger studies in the sijill, START_HERE 4d), badd8c5 (this list and the ledger moved into the repo), and the push of 2026-12-20 evening: the four caliphs' index, dossiers for al-Ghazali and Ibn ʿArabi, and the follow-up entries that brought ʿAli, ʿUmar, al-Ghazali and Ibn ʿArabi into the Najd and Amana cases. Sijill 719 entries; 11 dossiers in the repo. Stress test last reported at v55: 84 of 84 must, 0 of 15 goals, in 167 seconds. 58 open items.
+Last updated: 2026-12-21. **Repo at v56** (applied 2026-12-19, workflow run 50516471008) plus direct pushes of 2026-12-19 to 2026-12-21: three ledger studies in the sijill and START_HERE 4d; this list and the ledger moved into the repo; the four caliphs' index (hadith layer, then the athar works and Izalat al-khafa); dossiers for al-Ghazali and Ibn ʿArabi; and two follow-up studies that brought the caliphs and the masters into the Najd and Amana cases. Sijill 733 entries; 11 dossiers in the repo. Stress test last reported at v55: 84 of 84 must, 0 of 15 goals, in 167 seconds; **not run since** (next step, at Housam's word). 57 open items.
 
 How updates reach the repo now (since 2026-12-19)
 - Claude has write access through the Claude GitHub App and can start the workflow. Small changes (sijill entries, docs) are pushed directly; Housam reviews or asks Claude to merge.
@@ -43,7 +43,7 @@ How to use this list
 | # | Item | From | Goal |
 |---|---|---|---|
 | 15 | Superseded by items 50 to 52 (Rumi's voice). Kept for its goal number | stress test v50 | C7 |
-| 87 | Extend the caliphs' index beyond the hadith layer: the two Musannafs, al-Bayhaqi's Sunan and the other athar works of the Companions canon, and Shah Wali Allah's Izalat al-khafa; mark each row as the caliph's own words or his narration from the Prophet (now only a cue); sample the precision of the topic matches and the tail-of-chain rows; add stress-test rows for `caliphs.py` | caliphs' index (2026-12-20) | D8 |
+| 88 | The caliphs' index, what is left after 2026-12-21: measure its precision on a sample (topic matches, tail-of-chain rows, athar name patterns); keep out other bearers of the four names (ʿUmar ibn ʿAbd al-ʿAziz and the like); parse the chain of an athar so a report is tied to the caliph; add Ibn ʿAbd al-Barr's Istidhkar, Ibn Saʿd's Tabaqat and the histories; add stress-test rows for `caliphs.py`; find al-Jilani's chapter on the sects in al-Ghunya (not found by 'al-Khawarij') | caliphs' index (2026-12-21) | D8 |
 
 ### C2. Rumi's voice (Housam, 2026-10-03: "troubled by the silence of Rumi… make sure his work and knowledge is properly represented, even if we need his work in English")
 Finding behind these items: Rumi is in the library (Mathnawi 25,637 couplets with Nicholson numbering, Divan-i Shams, Fihi ma fihi, Majalis-i sabʿa), but searches are made in Arabic and he writes in Persian with his own vocabulary. In the ether case he was reported silent on the Malakut; a Persian search then found him at Mathnawi 4:3692-3693 ("the world of creation has directions; the world of the Command has none") and "la-makan" 92 times.
@@ -102,7 +102,6 @@ Finding behind these items: Rumi is in the library (Mathnawi 25,637 couplets wit
 | 73 | The seven stages of the soul: where the scheme first appears, and whether any secure work of al-Jilani has it (found only in Sirr al-asrar, doubtful) | Jilani case |
 | 74 | Whether a prophet's miracle (raising the dead) can appear as a saint's karama: al-Qushayri and the creed commentaries | Jilani case |
 | 82 | Kashf as evidence: Shah Wali Allah keeps his visions in separate books, apart from law; Ibn ʿArabi accepts kashf to confirm a hadith; al-Ghazali and the jurists. Set out each voice's words (open question from the Dihlawi podcast) | Dihlawi podcast |
-| 85 | What is left of the Najd and Amana follow-ups (al-Khattabi's gloss and ʿAli on the Khawarij were done on 2026-12-20): al-Nawawi on the two horns; Rumi, al-Jilani and Ibn ʿArabi on the Khawarij (the Futuhat has two passages, 1:307 and 3:175); Ibn ʿArabi's eight Futuhat passages on the trust; the three critics' passages on "the Dunya is the farm of the Hereafter"; Housam to confirm the Najd lecture's speaker | Najd case; Amana case |
 
 ### G. Juristic layer (larger; not for a small patch)
 | # | Item | From | Goal |
@@ -113,12 +112,12 @@ Finding behind these items: Rumi is in the library (Mathnawi 25,637 couplets wit
 ### H. Review
 | # | Item |
 |---|---|
-| 31 | A scholar's review of the verdicts and positions in the sijill; all entries are drafts (719 entries) |
+| 31 | A scholar's review of the verdicts and positions in the sijill; all entries are drafts (733 entries) |
 | 32 | Re-sample the rule-made class labels on critics' verdicts (not checked since v48) |
 | 33 | Re-measure duplicate works (24 at v48) |
 
 ## Suggested contents of v57
-Items 59, 2, 60, 61, 81, 86, 87, and 58 if a free text of a commentary is found. Then a second story of the Mathnawi (goal L8), and the studies in section F (72, 78, 82 and 85 first). Item 79 (transcribing Fuyud al-Haramayn) can run in a study chat at any time.
+Items 59, 2, 60, 61, 81, 86, 88, and 58 if a free text of a commentary is found. Then a second story of the Mathnawi (goal L8), and the studies in section F (72, 78 and 82 first). Item 79 (transcribing Fuyud al-Haramayn) can run in a study chat at any time.
 
 ## Done
 | Version | What |
@@ -158,3 +157,5 @@ Items 59, 2, 60, 61, 81, 86, 87, and 58 if a free text of a commentary is found.
 | direct push, 2026-12-20 (evening) | Item 14: dossiers for al-Ghazali (docs/dossiers/ghazali.md, with a map of the forty books of the Ihya) and Ibn ʿArabi (docs/dossiers/ibn_arabi.md); both mirrored in the Project |
 | direct push, 2026-12-20 (evening) | Item 17 withdrawn: al-Munqidh min al-dalal and Tahafut al-falasifa were already in the library (corpus/openiti/0505Ghazali, three witnesses and one; the Tahafut also in corpus/nur). Located in the al-Ghazali dossier |
 | direct push, 2026-12-20 (evening) | Item 85, in part: al-Khattabi's gloss of qarn as a generation confirmed at Fath al-Bari 13:47 and the verdict on the two horns corrected (superseding entry); ʿAli heard on the Khawarij; al-Ghazali, Ibn ʿArabi, ʿUmar and ʿAli heard on the trust (sijill/entries/2026-12-20-caliphs-and-masters-followup.jsonl, 11 entries) |
+| direct push, 2026-12-21 | Item 87: the caliphs' index extended to the athar works (4,591 paragraphs) and Izalat al-khafa (587 passages), in three layers kept apart, with a cue for the caliph's own words (`--own`, `--layer`). What is left is item 88 |
+| direct push, 2026-12-21 | Item 85 closed: Housam says Dr. Umar did not give the Najd lecture (speaker unidentified); al-Nawawi on the two horns; ʿAli's own words on the Khawarij; Rumi and Ibn ʿArabi on the Khawarij; Ibn ʿArabi's Futuhat passages on the trust; Abu Bakr on the trust; the critics on "the Dunya is the farm of the Hereafter" (sijill/entries/2026-12-21-every-seat-heard.jsonl, 14 entries). The geography of Yamama and Najd stays open as item 84 |

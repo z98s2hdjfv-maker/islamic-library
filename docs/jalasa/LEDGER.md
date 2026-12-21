@@ -20,7 +20,7 @@ How to use this ledger
 - When an entry is recorded in the sijill, mark it so here and cut it down to its summary; the full record, with every
   record id, is then the sijill file named.
 
-Started 2026-12-15. Entries: 3, all in the sijill. L1 and L2 were extended on 2026-12-20 with the caliphs' and the masters' seats.
+Started 2026-12-15. Entries: 3, all in the sijill. L1 and L2 were extended on 2026-12-20 and 2026-12-21 with the caliphs' and the masters' seats.
 
 **How entries now reach the repo (since 2026-12-19):** Claude has write access to github.com/z98s2hdjfv-maker/islamic-library
 through the Claude GitHub App. Small changes (sijill entries, this ledger, the do list) are pushed directly; Housam reviews
@@ -46,20 +46,27 @@ and push them with the entries.
 **Seats added on 2026-12-20** (`sijill/entries/2026-12-20-caliphs-and-masters-followup.jsonl`; all qualify the statement the same way: the trust is carried here):
 - Al-Ghazali: "that trust is knowledge of God and tawhid; the heart of every human being is prepared to bear it"
   (Ihyaʾ, wonders of the heart, `urn:shamela:ghazali.ihya_with_iraqi:r01493`, part 3 p. 493).
-- Ibn ʿArabi: "what trust is greater than deputyship on behalf of the Real over His servants?"; the offer was an offer,
-  not a command (`urn:shamela:ibnarabi.rahma:r01634`). Through a modern compilation; his eight Futuhat passages are unread.
+- Ibn ʿArabi, in the Futuhat itself (read 2026-12-21): "what trust is greater than deputyship on behalf of the Real over His
+  servants?" (4:185); the offer was an offer, not a command; the heavens' refusal was knowledge and the human being's
+  taking it up was rash (3:2, 2:630).
 - ʿUmar narrates: "the first thing lifted from the people is the trust, and the last to remain is the prayer"
   (al-Tabarani, Saghir 387; no grade in the layer).
 - ʿAli narrates: returning the trust is owed to Muslim and unbeliever alike (Shuʿab al-iman 4363; no grade in the layer).
-- Abu Bakr and ʿUthman: nothing on the trust in the caliphs' index (hadith layer only).
+- Abu Bakr, his own words on taking office (athar, read 2026-12-21): "truthfulness with me is the trust, and lying is
+  betrayal; the strong among you is weak with me until I take the right from him" (al-Bayhaqi 12788, chain not graded).
+- ʿUmar's own word, through Shah Wali Allah's late report (OCR): "the trust is that your inward not differ from your outward".
+- ʿUthman: nothing on the trust in any of the three layers of the caliphs' index.
 
-**Open:** Ibn ʿArabi's Futuhat passages on the trust; the athar works for the caliphs; the three critics' passages on the "farm" saying.
+- "The Dunya is the farm of the Hereafter": **no basis as a hadith** (al-Sakhawi: "I have not come upon it"; Ibn al-Ghars:
+  "not known"; al-Qari: its meaning is sound, from 42:20), read through al-ʿAjluni no. 1320.
+
+**Open:** nothing; a scholar's review of the drafts.
 
 ---
 
 ## L2. The Najd hadith, the Khawarij and Yamama (2026-12-13)
 **In the sijill:** `sijill/entries/2026-12-13-najd-khawarij.jsonl` (53 draft entries; commit 055f447, merged to main 2026-12-19).
-Speaker reported as Dr. Umar Faruq Abd-Allah by a second analysis; **not yet confirmed by Housam**.
+**Speaker unidentified.** A second analysis named Dr. Umar Faruq Abd-Allah; Housam says he did not give this lecture (2026-12-21).
 
 | # | Inference | Verdict (sijill word) |
 |---|---|---|
@@ -85,7 +92,21 @@ not go past their throats", al-Bukhari 5057) and says in his own words "I put ou
 of al-Nahrawan would not have been fought" (al-Nasaʾi, Kubra 8574, no grade in the layer); "among them are the people of
 Haruraʾ" (al-Hakim 3342, sahih). He marks them by traits, not homeland, and it is under him that they were fought.
 
-**Open:** al-Nawawi on the two horns; the geography in the library; Rumi, al-Jilani and Ibn ʿArabi on the Khawarij; the speaker.
+**Added 2026-12-21** (`sijill/entries/2026-12-21-every-seat-heard.jsonl`):
+- **ʿAli's own words** (athar, chains not graded): asked whether the people of al-Nahrawan were idolaters, "from idolatry
+  they fled"; hypocrites? "the hypocrites remember God only a little"; then what? "a people who rebelled against us"
+  (Ibn Abi Shayba 37942; al-Bayhaqi 16499). Of "no judgment but God's": "a true word by which falsehood is meant"; and
+  "some of them are still in the loins of men, not yet borne by women" (ʿAbd al-Razzaq, from Qatada): he too says they
+  recur by generations. He would not move against them until they committed an offence (Abu ʿUbayd 476).
+- **Al-Nawawi** (Minhaj 2:29): the two horns are the two sides of Satan's head, or his two hosts, or his two parties
+  among the unbelievers; the east in general, in the Prophet's time, at the Dajjal's, and between.
+- **Rumi:** the Khariji is the type of the one who wrongs the Prophet's house (Mathnawi 2:2203; Divan ghazal 1621).
+- **Ibn ʿArabi:** "do not lean on a party of the Khawarij, people of sharp tongues" (Futuhat 1:307); cites the report that
+  withholds "to the Fire" from them (3:175).
+- **Silent:** Abu Bakr, ʿUmar, ʿUthman (the sect arose after them); al-Jilani's own works (one word searched). A later
+  defence of al-Jilani in his folder calls the Wahhabiyya "of the Khawarij": a later author's application, not his voice.
+
+**Open:** the geography of Yamama and Najd in the library (do list 84).
 
 ---
 

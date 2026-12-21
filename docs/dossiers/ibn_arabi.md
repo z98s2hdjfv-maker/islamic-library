@@ -46,8 +46,8 @@ All Futuhat ids below are `urn:shamela:ibnarabi.futuhat.arabiyya:` + id, old Cai
 | The perfect human being | 109 passages | |
 | The fixed entities (aʿyan thabita) | 21 passages | |
 | Imagination and the barzakh | "al-khayal" 208 passages | |
-| **The trust (33:72)** | `r00157` (1:156), `r00840` (2:77), `r01376` (2:613), `r01393` (2:630), `r01458` (3:2), `r01791` (3:333), `r02167` (4:138), `r02214` (4:185); Rahma `urn:shamela:ibnarabi.rahma:r01634` | only the Rahma passage has been read ("what trust is greater than deputyship on behalf of the Real over His servants?"): sijill `position:am-ibn-arabi-trust-is-deputyship` and its open question |
-| The Khawarij | `r00308` (1:307), `r01633` (3:175) | not read (Najd case) |
+| **The trust (33:72)** | `r00157` (1:156), `r00840` (2:77), `r01376` (2:613), `r01393` (2:630), `r01458` (3:2), `r01791` (3:333), `r02167` (4:138), `r02214` (4:185); Rahma `urn:shamela:ibnarabi.rahma:r01634` | read on 2026-12-21: "what trust is greater than deputyship on behalf of the Real over His servants?" is at 4:185; the refusal of the heavens was knowledge, not ignorance (3:2, 2:630), and real speech (3:333, 2:77, 2:613). Sijill `position:am-ibn-arabi-trust-in-the-futuhat` |
+| The Khawarij | `r00308` (1:307, a line of verse), `r01633` (3:175, the report of their heads) | read on 2026-12-21: sijill `position:nj-ibn-arabi-the-khawarij` |
 | ʿIsa: the Fusus chapter | Fusus `urn:lib:ibnarabi.fusus.nizamaldin_textlayer:00313` | with the Project's ʿIsa and Maryam dossier |
 | Musa and Pharaoh: the Fusus chapter | Fusus `…:00444`; "Firʿawn" 70 passages in the Futuhat | the faith of Pharaoh is his most attacked position: set the Futuhat beside the Fusus |
 | The Muhammadan chapter of the Fusus | Fusus `…:00477` | |

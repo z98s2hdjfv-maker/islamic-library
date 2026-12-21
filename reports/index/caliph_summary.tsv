@@ -1,44 +1,51 @@
-topic	label	Abu Bakr	Umar	Uthman	Ali
-(records)	all records of the caliph in the hadith layer	249	1164	271	2519
-khawarij	the Khawarij	0	1	0	29
-fitna	trials and civil strife	0	18	0	15
-mashriq	the east, Iraq, Najd	9	9	1	20
-amana	the trust	0	2	0	5
-dunya	this world	19	31	5	33
-akhira	death, the grave, the Hereafter	14	76	8	92
-khilafa	the caliphate and the pledge	0	22	2	13
-shura	consultation	0	3	0	4
-qada	judging and justice	1	11	5	52
-bayt_mal	public wealth	1	37	1	42
-bidca	innovation and the Sunna	0	4	0	11
-quran	the Quran and its collection	1	43	25	121
-ilm	knowledge	2	16	1	38
-qadar	the decree	1	15	0	20
-taqwa	fear of God and the heart	0	1	1	6
-tawba	repentance and forgiveness	7	4	0	10
-dua	supplication and remembrance	19	7	0	22
-ahl_bayt	the Prophet's household	3	10	3	175
-sahaba	the merits of the Companions	88	476	61	853
-ridda	the apostasy wars and Musaylima	0	1	2	1
-dajjal	the Dajjal and the Hour	7	14	0	11
-wilaya	the saints and the hidden hierarchy	0	2	0	1
-ruya	dreams and visions	0	2	0	1
-jihad	fighting and the campaigns	7	5	0	14
-nisa	marriage and the family	9	36	2	63
-salat	prayer	6	97	35	246
-sawm_hajj	fasting and pilgrimage	10	40	3	46
-riba	trade, usury and earnings	4	12	0	22
-awtad	the Pillars	0	1	0	1
-abdal	the Substitutes	0	0	0	1
-dhikr	remembrance	1	0	0	2
-qada_qadar	the decree (qadaʾ and qadar)	1	17	2	39
-irada	the divine Will	0	0	0	1
-qudra	the divine Power	0	0	1	0
-umm_kitab	the Mother of the Book	0	0	0	1
-fitra	the primordial nature (fitra)	0	0	0	4
-kursi	the Footstool (kursi)	0	0	0	1
-arsh	the Throne (ʿarsh)	0	3	0	35
-sab_samawat	the seven heavens	0	4	0	9
-malakut	the Malakut (the unseen dominion)	5	0	0	0
-awwal_makhluq	the first created thing	0	0	0	1
-(none)	no topic matched	109	509	150	1154
+topic	label	Abu Bakr (hadith)	Abu Bakr (athar)	Abu Bakr (izala)	Umar (hadith)	Umar (athar)	Umar (izala)	Uthman (hadith)	Uthman (athar)	Uthman (izala)	Ali (hadith)	Ali (athar)	Ali (izala)
+(records)	all records of the caliph in the layer	248	296	96	1165	2055	390	271	265	41	2520	1975	60
+khawarij	the Khawarij	0	1	0	1	1	1	0	0	0	29	26	3
+fitna	trials and civil strife	0	1	2	18	4	11	0	0	5	15	8	4
+mashriq	the east, Iraq, Najd	9	7	2	9	70	42	1	11	2	20	53	3
+amana	the trust	0	1	0	2	4	1	0	0	0	5	2	0
+dunya	this world	19	6	5	32	20	18	5	1	0	33	3	7
+zuhd	renunciation and scruple	0	0	0	0	2	5	0	0	0	0	0	1
+akhira	death, the grave, the Hereafter	14	8	13	76	40	31	8	3	3	92	27	6
+khilafa	the caliphate and the pledge	0	13	35	22	145	193	2	8	12	13	34	22
+shura	consultation	0	0	2	3	17	15	0	0	1	4	4	0
+qada	judging and justice	1	36	8	11	200	28	5	32	3	52	109	3
+bayt_mal	public wealth	1	18	6	37	127	39	1	8	4	42	31	3
+bidca	innovation and the Sunna	0	2	5	4	23	22	0	2	1	11	32	5
+quran	the Quran and its collection	1	14	17	43	56	64	25	10	7	120	47	15
+ilm	knowledge	2	2	8	16	19	21	1	3	0	38	9	3
+qadar	the decree	1	0	2	15	4	6	0	0	0	20	6	1
+taqwa	fear of God and the heart	0	4	2	1	3	21	1	0	1	6	5	2
+tawba	repentance and forgiveness	7	3	5	4	4	21	0	0	0	10	4	2
+dua	supplication and remembrance	19	3	1	7	8	10	0	1	0	22	17	1
+ahl_bayt	the Prophet's household	3	44	9	10	302	36	3	31	6	175	355	19
+sahaba	the merits of the Companions	87	249	96	476	2055	390	60	265	41	853	1778	60
+ridda	the apostasy wars and Musaylima	0	14	2	1	7	6	2	0	0	1	7	1
+dajjal	the Dajjal and the Hour	7	3	2	14	5	6	0	0	2	11	3	4
+wilaya	the saints and the hidden hierarchy	0	0	0	2	3	6	0	0	0	1	0	1
+ruya	dreams and visions	0	1	1	2	2	3	0	2	0	1	0	2
+jihad	fighting and the campaigns	7	4	3	5	24	13	0	5	2	14	15	0
+nisa	marriage and the family	9	12	4	37	121	52	2	6	2	63	87	3
+salat	prayer	5	18	4	97	115	55	35	26	8	246	135	4
+sawm_hajj	fasting and pilgrimage	10	4	5	40	49	23	3	2	3	46	45	3
+riba	trade, usury and earnings	4	2	1	12	20	6	0	4	0	22	8	1
+awtad	the Pillars	0	1	0	1	7	0	0	1	0	1	8	0
+abdal	the Substitutes	0	0	0	0	0	0	0	0	0	1	0	0
+nuqaba	the Chiefs	0	1	0	0	0	0	0	0	0	0	0	0
+afrad	the Singular Ones	0	0	0	0	0	1	0	0	0	0	0	0
+dhikr	remembrance	1	0	0	0	5	2	0	1	0	2	7	0
+munajat	intimate converse	0	0	1	0	0	1	0	0	0	0	0	0
+qada_qadar	the decree (qadaʾ and qadar)	1	0	4	17	17	12	2	1	0	39	22	2
+irada	the divine Will	0	0	0	0	0	2	0	0	0	1	0	0
+qudra	the divine Power	0	0	1	0	1	3	1	0	0	0	0	0
+umm_kitab	the Mother of the Book	0	0	0	0	0	0	0	0	0	1	1	0
+kasb	acquisition (kasb)	0	0	0	0	0	0	0	1	0	0	0	0
+fitra	the primordial nature (fitra)	0	0	0	0	0	0	0	0	0	4	4	0
+miraj	the Ascent (miʿraj and night journey)	0	1	1	0	0	1	0	0	0	0	0	1
+sidra	the Lote Tree of the Limit	0	0	0	0	0	0	0	0	0	0	1	0
+kursi	the Footstool (kursi)	0	0	0	0	0	1	0	0	0	1	1	0
+arsh	the Throne (ʿarsh)	0	0	1	3	0	2	0	0	0	35	5	2
+sab_samawat	the seven heavens	0	0	0	4	1	1	0	0	0	9	3	1
+malakut	the Malakut (the unseen dominion)	5	2	1	0	0	0	0	0	0	0	0	0
+awwal_makhluq	the first created thing	0	0	0	0	0	0	0	0	0	1	0	0
+(none)	no topic matched	109	26	0	509	0	0	151	0	0	1156	131	0
