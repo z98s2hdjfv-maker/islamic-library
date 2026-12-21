@@ -9,6 +9,8 @@ mirror: Claude edits the repo file, pushes it, then uploads the same file to the
 
 How to use this ledger
 - **Before a study:** search this ledger and the dossiers first. If a saying or inference is already here, start from it.
+- **Hear every seat:** run `pipeline/index/caliphs.py` for the four caliphs and search each master in his own language;
+  say in the entry which seats were searched and which were silent.
 - **After a study:** add an entry with the next free number (L1, L2, ...). Never renumber.
 - **Every entry is a draft** until a scholar reviews it, as in the sijill.
 - **Say where each point comes from:** `library` (record id or printed number given), `report` (an internet research
@@ -18,7 +20,7 @@ How to use this ledger
 - When an entry is recorded in the sijill, mark it so here and cut it down to its summary; the full record, with every
   record id, is then the sijill file named.
 
-Started 2026-12-15. Entries: 3, all in the sijill.
+Started 2026-12-15. Entries: 3, all in the sijill. L1 and L2 were extended on 2026-12-20 with the caliphs' and the masters' seats.
 
 **How entries now reach the repo (since 2026-12-19):** Claude has write access to github.com/z98s2hdjfv-maker/islamic-library
 through the Claude GitHub App. Small changes (sijill entries, this ledger, the do list) are pushed directly; Housam reviews
@@ -41,7 +43,17 @@ and push them with the entries.
 - Not found as hadith: "the Dunya is the farm of the Hereafter" (listed by al-Sakhawi 497, al-Qari 205, al-ʿAjluni 1320;
   passages not read); "work for your Dunya as if you will live forever".
 
-**Open:** Ibn ʿArabi and the four caliphs not searched; the three critics' passages on the "farm" saying not read.
+**Seats added on 2026-12-20** (`sijill/entries/2026-12-20-caliphs-and-masters-followup.jsonl`; all qualify the statement the same way: the trust is carried here):
+- Al-Ghazali: "that trust is knowledge of God and tawhid; the heart of every human being is prepared to bear it"
+  (Ihyaʾ, wonders of the heart, `urn:shamela:ghazali.ihya_with_iraqi:r01493`, part 3 p. 493).
+- Ibn ʿArabi: "what trust is greater than deputyship on behalf of the Real over His servants?"; the offer was an offer,
+  not a command (`urn:shamela:ibnarabi.rahma:r01634`). Through a modern compilation; his eight Futuhat passages are unread.
+- ʿUmar narrates: "the first thing lifted from the people is the trust, and the last to remain is the prayer"
+  (al-Tabarani, Saghir 387; no grade in the layer).
+- ʿAli narrates: returning the trust is owed to Muslim and unbeliever alike (Shuʿab al-iman 4363; no grade in the layer).
+- Abu Bakr and ʿUthman: nothing on the trust in the caliphs' index (hadith layer only).
+
+**Open:** Ibn ʿArabi's Futuhat passages on the trust; the athar works for the caliphs; the three critics' passages on the "farm" saying.
 
 ---
 
@@ -54,7 +66,7 @@ Speaker reported as Dr. Umar Faruq Abd-Allah by a second analysis; **not yet con
 | 1 | He blessed Sham and Yemen and withheld it from Najd, silent three times | affirmed with corrections (mixed): al-Bukhari 1037, 7094; he began the prayer himself, "they" asked, and he answered the third time |
 | 2 | "But for the sun and moon there I would not look that way" | not found (unsupported) |
 | 3 | Najd = central plateau, capital Yamama = Riyadh | qualified (overstated): al-Khattabi in Fath 13:47, Medina's najd is the desert of Iraq; versions naming Iraq (al-Bazzar 5881; al-Tabarani Kabir 12553, 13422, Awsat 4098); Salim applies it to Iraq (Muslim 2905); Ibn Hibban reads al-Bahrayn and Musaylima (Ihsan 6648) |
-| 4 | Two horns = two generations of Khawarij | qualified, with real support (mixed): Ibn Hajar reads sides of Satan's head (Fath 6:340, 6:352); but Ibn Maja 174 calls each wave of Khawarij a "qarn" (al-Busiri: sahih chain) |
+| 4 | Two horns = two generations of Khawarij | **corrected 2026-12-20**: a reading with classical support (still mixed). Al-Khattabi, quoted by Ibn Hajar at Fath 13:47: a qarn is "a people who arise after others have passed"; Ibn Maja 174 calls each wave of Khawarij a "qarn" (al-Busiri: sahih chain). Claude had wrongly reported the generation reading as not found. Not found: a commentator who names the two as the early and the late Khawarij. Ibn Hajar's own preference is "Satan's power"; elsewhere, the two sides of his head (Fath 6:340, 6:352) |
 | 5 | Khawarij are the worst of creation | affirmed (holds): Muslim 1067 |
 | 6 | The Companions' prayer looks small beside theirs | affirmed (holds): al-Bukhari 3610, Muslim 1064 |
 | 7 | "The destruction of this religion will be in Yamama" | not found (unsupported); the sound hadith names young men of Quraysh (al-Bukhari 7058) |
@@ -68,8 +80,12 @@ Hajr as chief town; al-Khattabi is said to gloss qarn as "a people who arise aft
 Yamama was taken by riders sent "toward Najd" (al-Bukhari 4372); the Saudi Permanent Committee (fatwa 6667) reads the
 hadith as the whole East and names Musaylima's fitna; the Yamama "destruction" line has only late polemical parallels.
 
-**Open:** check the al-Khattabi qarn gloss at Fath 13:47 (it would move inference 4 toward the lecture) and al-Nawawi on
-the two horns; check the geography in the library; ʿAli and the masters on the Khawarij; the speaker.
+**ʿAli's seat, added 2026-12-20:** he narrates their marks ("young in years, foolish in understanding ... their faith does
+not go past their throats", al-Bukhari 5057) and says in his own words "I put out the eye of the fitna; but for me the people
+of al-Nahrawan would not have been fought" (al-Nasaʾi, Kubra 8574, no grade in the layer); "among them are the people of
+Haruraʾ" (al-Hakim 3342, sahih). He marks them by traits, not homeland, and it is under him that they were fought.
+
+**Open:** al-Nawawi on the two horns; the geography in the library; Rumi, al-Jilani and Ibn ʿArabi on the Khawarij; the speaker.
 
 ---
 

@@ -28,6 +28,7 @@ don't cover, and say which is which.
 | Rumi, in his own words (v53) | He writes in Persian with his own vocabulary: `corpus/mathnawi/full/` (25,637 couplets, Nicholson numbering), `corpus/rumi/` (Divan-i Shams, Fihi ma fihi, Majalis-i sabʿa). `textsearch.py "مرآة القلب" --folder rumi,mathnawi` now also searches his Persian words for an Arabic term (`catalogs/term_bridge.tsv`); `lookup.py --concept malakut --work rumi,mathnawi` lists his couplets on a concept; the map is `docs/dossiers/rumi.md`. Translate each passage you quote and mark the translation as yours |
 | Al-Jilani: his own voice, and the books about him (v55) | `docs/dossiers/jilani.md`. His works (al-Fath al-rabbani, Futuh al-ghayb, al-Ghunya) are one layer; the hagiographies (al-Shattanawfi's Bahja, al-Tadifi's Qalaʾid) are reports about him, generations later: say which you quote. `textsearch.py --work` takes several names since v55 (`--work MajmucFatawa,FurqanBaynaAwliya`) |
 | A couplet of the Mathnawi with its story (v54) | `python3 pipeline/mathnawi/story.py 1:263`: Rumi's heading, the story, who speaks, the recorded readings. See section 4c |
+| What the four caliphs narrate or say on a topic (2026-12-20) | `python3 pipeline/index/caliphs.py --repo . --caliph ali --topic khawarij` (`--topics` lists them; `--count`; `--phrase`). 4,203 records of Abu Bakr, ʿUmar, ʿUthman and ʿAli in the hadith layer. Most are the Prophet's words as the caliph narrates them: read the record for who speaks. Their own rulings in the athar works are not indexed yet. `docs/index/CALIPHS.md` |
 | Many sayings at once (v53) | `python3 pipeline/hadith/authenticate.py --brief "<saying>" "<another>" ...`: one short block per saying (collections, grades, critics, and the standing an earlier study already recorded in the sijill). Then run without `--brief` on the few you must read |
 | An OCR page's reliability | `reports/collation/confidence.tsv.gz` (level; every OCR work has one: `no_witness` means nothing to check it against) and `apparatus/best_reading/` (corrected reading) |
 
@@ -36,7 +37,10 @@ don't cover, and say which is which.
 - **Count first, then read a few:** `--count` shows where the hits are; then fetch only what you need with
   `--limit 3 --context 80`. Never print whole files or long passages "to see".
 - **Narrow:** `--folder` and `--work` keep searches fast and outputs short. A sparse clone of the folders you need is enough.
-- **Start from what exists:** the dossiers, `sijill/views/` (earlier findings) and the indexes before new searches.
+- **Start from what exists:** the Jalasa ledger (`docs/jalasa/LEDGER.md`), the dossiers (`docs/dossiers/`: now also al-Ghazali and
+  Ibn ʿArabi), `sijill/views/` (earlier findings) and the indexes before new searches.
+- **Hear every seat:** before closing a case, run `caliphs.py` for the four caliphs and search each master in his own
+  language; say which seats were searched and which were silent.
 
 ## 4. Cite properly
 - **Pages (v42):** OpenITI page markers mark the END of a page, so a record starts on `page_before + 1`; lookup,
